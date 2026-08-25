@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Guia SQL profissional para PostgreSQL com consultas, joins, agregações, performance, erros comuns e boas práticas."
+    />
+    <title>SQL Library | PostgreSQL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="container header-inner">
+          <div>
+            <span class="badge">PostgreSQL • SQL</span>
+            <h1>SQL Library</h1>
+            <p class="subtitle">
+              Guia prático para consultas, joins, desempenho, transações e boas práticas em PostgreSQL.
+            </p>
+          </div>
+
+          <div class="header-meta">
+            <div class="stat-pill"><strong>40+</strong> comandos</div>
+            <div class="stat-pill"><strong>10</strong> categorias</div>
+            <div class="stat-pill"><strong>PG</strong> PostgreSQL</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="toolbar-wrap">
+        <div class="container toolbar">
+          <input id="search" type="search" placeholder="Pesquisar: JOIN, COUNT, UPDATE, usuários..." aria-label="Pesquisar SQL" />
+          <button class="btn btn-secondary" id="printBtn" type="button">🖨️ Imprimir</button>
+          <button class="btn btn-ghost" id="clearBtn" type="button">Limpar</button>
+        </div>
+      </div>
+
+      <div class="container content-layout">
+        <aside class="sidebar">
+          <div class="sidebar-card">
+            <h2>Categorias</h2>
+            <nav id="sidebarNav" aria-label="Navegação de categorias"></nav>
+          </div>
+        </aside>
+
+        <main class="main-content" id="content"></main>
+      </div>
+
+      <div id="emptyState" class="empty-state" hidden>
+        Nenhum conteúdo encontrado para essa busca.
+      </div>
+
+      <footer class="footer">
+        SQL Library • PostgreSQL • Guia profissional para desenvolvimento
+      </footer>
+    </div>
+
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
